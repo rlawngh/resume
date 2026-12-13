@@ -124,7 +124,7 @@
   \resumeSubHeadingListStart
     \resumeSubheading
       {Seoul National University}{Seoul, South Korea}
-      {BS in Electrical and Computer Engineering, Mathematical Science}{Mar. 2021 -- }
+      {BS in Electrical and Computer Engineering, Mathematical Science}{Mar. 2021 -- Aug. 2027 (Expected)}
       \resumeItemListStart
         \resumeItem{Current GPA: 3.6/4.30 ($\approx$ 93.0\%)}
         % \resumeItem{Current GPA: 3.62/4.30}
@@ -138,11 +138,10 @@
   \resumeSubHeadingListStart
 
   \resumeSubheading
-  {CryptoLab, Inc. — Homomorphic Encryption Engineer}{}
-  {HEaaN2 Library}{Jun. 2026 -- Present}
+  {CryptoLab, Inc. — Homomorphic Encryption Engineer (Intern)}{Seoul, South Korea}
+  {HEaaN2 Library}{Jun. 2026 -- Dec. 2026}
   \resumeItemListStart
-    \resumeItem{Implemented encrypted MLP inference on the MNIST dataset using the HEaaN2 CKKS library (see Projects)}
-    \resumeItem{Currently working on re-implementing HEaaN2 to conform with the ISO/IEC international standard}
+    \resumeItem{Built encrypted MNIST MLP inference on HEaaN2 (see Projects) and worked on re-implementing HEaaN2 to conform with the ISO/IEC (CKKS) international standard draft}
     \resumeItem{Performed a clause-by-clause gap analysis between the ISO draft and the HEaaN2 technical specification, identifying mismatches in bootstrap pipeline ordering, EvalMod approximation, rescaling, and evaluation-key format}
   \resumeItemListEnd
 
@@ -167,10 +166,9 @@
 \resumeProjectHeading
 {\textbf{Undergraduate Thesis: ISI Pre-equalization for mmWave MIMO Systems}}{Jun. 2025 -- Dec. 2025}
 \resumeItemListStart
-\resumeItem{Modeled ultra-wideband mmWave MIMO channels and inter-symbol interference using linear signal processing theory}
-\resumeItem{Designed and implemented an ISI pre-equalization scheme in MATLAB}
-\resumeItem{Ran Monte Carlo simulations to evaluate performance under realistic multipath channels}
-\resumeItem{Improved SNR performance compared to conventional equalization baselines}
+\resumeItem{Proposed a sub-array channel approximation (SA-DAM) balancing model accuracy and complexity, as the narrowband assumption fails for large, wideband arrays}
+\resumeItem{Formulated hybrid beamformer design as constrained matrix approximation (constant modulus, transmit power) and solved it with OMP; fixed numerical ill-conditioning via a condition-number guard and regularized least squares}
+\resumeItem{MATLAB Monte Carlo vs.\ narrowband baseline and per-antenna ground truth: $\sim$9 dB SINR gain, within 0.4 dB of ground truth, same runtime}
 \resumeItemListEnd
 
 \resumeSubHeadingListEnd
@@ -182,17 +180,17 @@
       \resumeProjectHeading
       {\textbf{Homomorphic MNIST MLP Inference on HEaaN2} $|$ \emph{Homomorphic Encryption, C++}}{Jun. 2026 -- Aug. 2026}
       \resumeItemListStart
-        \resumeItem{Implemented encrypted MLP inference on the MNIST dataset using the HEaaN2 CKKS library}
-        \resumeItem{Applied PCMM (plaintext-ciphertext matrix multiplication) to efficiently evaluate matrix multiplication under encryption}
-        \resumeItem{Optimized rotation and multiplication cost within the packed encoding scheme to reduce homomorphic evaluation latency}
+        \resumeItem{Compared 1/2/3-layer MLPs and CNN by multiplicative depth vs.\ accuracy; trained a 2-layer MLP with $x^2$ activation (accuracy 97.96\%, no bootstrapping)}
+        \resumeItem{Implemented PCMM (plaintext-ciphertext matrix multiplication) alongside a teammate's Halevi--Shoup version; PCMM removed rotations and key-switching and was adopted}
+        \resumeItem{Measured MNIST pixel distribution and center-cropped inputs from 28$\times$28 to 22$\times$22, halving packed slots from 1,024 to 512}
+        \resumeItem{Team submission ranked 1st in all batch sizes on the FHE Benchmarking ML inference leaderboard (27--453$\times$ faster than the previous leader)}
       \resumeItemListEnd
 
       \resumeProjectHeading
       {\textbf{AI Product Recognition Competition — Encouragement Award} $|$ \emph{Deep Learning, Python}}{Jul. 2024}
       \resumeItemListStart
-        \resumeItem{Developed a deep learning-based computer vision model for automated product recognition in unmanned retail environments}
-        \resumeItem{Implemented data preprocessing, augmentation, and CNN/Transformer-based architectures}
-        \resumeItem{Optimized training through hyperparameter tuning and ensemble methods}
+        \resumeItem{Built a YOLO-based object detection model for automated product recognition in unmanned retail environments (3-person team)}
+        \resumeItem{Constructed the dataset and analyzed false negatives by product and scene to guide data-side improvements}
         \resumeItem{Received Encouragement Award}
       \resumeItemListEnd
 
@@ -206,7 +204,7 @@
  \begin{itemize}[leftmargin=0.15in, label={}]
     \small{\item{
      \textbf{Programming Languages}{: C/C++, Python, JavaScript, MATLAB} \\
-     \textbf{Developer Tools}{: Git, LaTeX} \\
+     \textbf{Tools \& Libraries}{: Git/GitHub, Linux, Docker, CMake, LaTeX} \\
      \textbf{Languages}{: Korean (Native), English (Fluent)} \\
     }}
 
